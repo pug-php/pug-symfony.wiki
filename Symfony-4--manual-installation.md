@@ -1,4 +1,4 @@
-To use Pug as a template engine in Symfony 4, you need to follow those steps:
+To use Pug as a template engine in Symfony 4+, you need to follow those steps:
 
 ## config/services.yaml
 
